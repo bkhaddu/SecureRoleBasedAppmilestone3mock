@@ -1,0 +1,11 @@
+@{
+    ViewData["Title"] = "UserProfile";
+}
+
+<h1>User Profile</h1>
+<p>Welcome, User! Here is your profile information.</p>
+
+@if (ViewBag.GreetingName is string name)
+{
+    <p>Signed in as: @name</p>
+}
